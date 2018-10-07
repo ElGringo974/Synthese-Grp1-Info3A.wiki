@@ -7,10 +7,9 @@ i-b)""""""""" Soit un ensemble/tableau possédant N éléments/cases alors il fa
 /* Entrée : Tableau d'entiers et sa taille n
  * Sortie : Affichage du tableau    */
 
-        void print(int t[], int n) {
-	int i ;
-
-	for(i=0;i<n;i++) printf("%d",t[i]) ;
+void print(int t[], int n) {
+int i ;
+for(i=0;i<n;i++) printf("%d",t[i]) ;
 }
 
 2-c)
